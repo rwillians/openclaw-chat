@@ -1,0 +1,19 @@
+{
+  "folders": [
+    { "path": ".", "name": "@rwillians/openclaw-chat" },
+  ],
+  "extensions": {
+    "recommendations": [
+      "EditorConfig.EditorConfig",
+      "fabiospampinato.vscode-highlight"
+    ]
+  },
+  "settings": {
+    "highlight.regexes": {
+      "(([\\^↑↓←→]\\s+)?(@let-it-crash|@todo))": {
+        "filterFileRegex": ".exs?$",
+        "decorations": [{ "fontWeight": "bold" }]
+      }
+    }
+  }
+}
